@@ -2,5 +2,10 @@
 name = "hole"
 version = "0.1.0"
 edition = "2024"
+authors = ["happyboy <superhappyboy1995@gmail.com>"]
+description = "A P2P library with NAT hole punching, relay, and discovery for direct connections."
+license = "Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/0xhappyboy/hole"
 
 [dependencies]
